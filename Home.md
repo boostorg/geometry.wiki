@@ -22,6 +22,6 @@ Note that the library extensions are not distributed in the official Boost relea
 
 More information may be found at the [Boost.Geometry documentation](http://www.boost.org/doc/libs/release/libs/geometry/doc/html/index.html) webpage.
 
-Boost.Geometry was accepted by Boost at November 28, 2009 (review report).
+Boost.Geometry was accepted by Boost at November 28, 2009 ([review report](http://permalink.gmane.org/gmane.comp.lib.boost.announce/246)).
 
-There is a Boost.Geometry mailing list. The mailing list and its messages are also accessible from Nabble as Boost Geometry. Also on the Boost Developers list and on the Boost Users list Boost.Geometry is discussed.
+There is a Boost.Geometry [mailing list](http://lists.boost.org/mailman/listinfo.cgi/geometry). The mailing list and its messages are also accessible from [Nabble](http://boost-geometry.203548.n3.nabble.com/) as Boost Geometry. Also on the Boost Developers list and on the Boost Users list Boost.Geometry is discussed.
