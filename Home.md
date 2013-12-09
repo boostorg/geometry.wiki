@@ -14,6 +14,7 @@ Distributed under the Boost Software License, Version 1.0. (See accompanying fil
 * [Introduction](http://github.com/boostorg/geometry/wiki/Introduction)
 * [Compilation](http://github.com/boostorg/geometry/wiki/Compilation)
 * [Design Rationale](http://github.com/boostorg/geometry/wiki/Design-Rationale)
+* [Quick Start](http://github.com/boostorg/geometry/wiki/Quick-Start)
 
 ### Contributions
 
@@ -27,4 +28,4 @@ Boost.Geometry contains contributions by:
 
 ### External links
 
-[Boost.Geometry documentation](http://www.boost.org/doc/libs/release/libs/geometry/doc/html/index.html)
+[Boost.Geometry documentation](http://boost.org/libs/geometry)
