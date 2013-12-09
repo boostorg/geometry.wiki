@@ -8,7 +8,7 @@ Boost.Geometry might be used in all domains where geometry plays a role: mapping
 
 The library follows existing conventions:
 
-* conventions from boost
+* conventions from [Boost](http://www.boost.org/development/requirements.html)
 * conventions from the std library
 * conventions and names from one of the [OGC](http://www.opengeospatial.org/) standards on geometry and, more specificly, from the [OGC Simple Feature Specification](http://www.opengeospatial.org/standards/sfa)
 
