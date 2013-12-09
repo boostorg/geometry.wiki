@@ -24,4 +24,4 @@ More information may be found at the [Boost.Geometry documentation](http://www.b
 
 Boost.Geometry was accepted by Boost at November 28, 2009 ([review report](http://permalink.gmane.org/gmane.comp.lib.boost.announce/246)).
 
-There is a Boost.Geometry [mailing list](http://lists.boost.org/mailman/listinfo.cgi/geometry). The mailing list and its messages are also accessible from [Nabble](http://boost-geometry.203548.n3.nabble.com/) as Boost Geometry. Also on the Boost Developers list and on the Boost Users list Boost.Geometry is discussed.
+There is a [Boost.Geometry mailing list](http://lists.boost.org/mailman/listinfo.cgi/geometry). The mailing list and its messages are also accessible from [Nabble](http://boost-geometry.203548.n3.nabble.com/) as Boost Geometry. Also on the [Boost Developers list](http://lists.boost.org/mailman/listinfo.cgi/boost) and on the [Boost Users list](http://lists.boost.org/mailman/listinfo.cgi/boost-users) Boost.Geometry is discussed.
