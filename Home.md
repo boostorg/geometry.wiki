@@ -13,6 +13,7 @@ Distributed under the Boost Software License, Version 1.0. (See accompanying fil
 
 * [Introduction](http://github.com/boostorg/geometry/wiki/Introduction)
 * [Compilation](http://github.com/boostorg/geometry/wiki/Compilation)
+* [Design Rationale](http://github.com/boostorg/geometry/wiki/Design-Rationale)
 
 ### Contributions
 
