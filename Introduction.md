@@ -20,7 +20,7 @@ The library development upstream is available from the [Boost GitHub repository]
 
 Note that the library extensions are not distributed in the official Boost releases, but only available in the Boost develop branch and that they are subject to change.
 
-More information may be found at the [Boost.Geometry documentation](http://www.boost.org/doc/libs/release/libs/geometry/doc/html/index.html) webpage.
+More information can be found in the [Boost.Geometry documentation](http://boost.org/libs/geometry).
 
 Boost.Geometry was accepted by Boost at November 28, 2009 ([review report](http://permalink.gmane.org/gmane.comp.lib.boost.announce/246)).
 
