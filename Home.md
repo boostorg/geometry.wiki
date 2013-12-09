@@ -22,3 +22,7 @@ Boost.Geometry contains contributions by:
 * Federico Fernández (preliminary version of R-tree spatial index)
 * Karsten Ahnert (patch for cross-track distance)
 * Mats Taraldsvik (documentation: adapting a legacy model)
+
+### External links
+
+[Boost.Geometry documentation](http://www.boost.org/doc/libs/release/libs/geometry/doc/html/index.html)
