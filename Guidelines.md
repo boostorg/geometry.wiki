@@ -33,7 +33,7 @@ Some guidelines specific to Boost.Geometry library are outlined below.
 * Header within these sections should be ordered alphabetically, especially if there are many of them included.
 * Namespaces don't increase the level of indentation.
   In all other cases braces increase the level of indentation.
-```
+```c++
 namespace boost { namespace geometry
 {
 
@@ -63,14 +63,14 @@ struct my_new_model
   The public members define class interface, thus they are of the highest interested for users, so show them first.
   * Exceptions to this rule are allowed for typedef aliases required to be defined first.
 
-[heading Code formatting and indentation]
+### Code formatting and indentation
 
 * The code is indented with spaces, 4 spaces per tab.
 * The preferred line length is 80 characters, with maximum length of 100.
   * The limit is relaxed for very long string literals (e.g. Well-Known Text with data used in tests and examples).
 * Member/base initialization list for constructors on the same line,
   if it's small (1-2 members) or 1 member/base per line with leading comma on the left:
-```
+```c++
 struct T
 {
     T(int a, int b)
