@@ -1,4 +1,4 @@
-## Guidelines for developers
+## Guidelines for Developers
 
 This library is maintained by several developers, and in order it to have
 a consistent design, look and feel, a few guidelines need to be followed.
