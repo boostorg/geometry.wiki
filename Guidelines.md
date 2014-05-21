@@ -14,12 +14,10 @@ Some guidelines specific to Boost.Geometry library are outlined below.
 * Do not put any history or revision information in comments in source files. Log it with VCS used in the Boost project.
 * Every header shall have `#include` guard based on header path and file name:
 
-`
     #ifndef BOOST_GEOMETRY_<DIR1>_<DIR2>_<FILE>_HPP
     #define BOOST_GEOMETRY_<DIR1>_<DIR2>_<FILE>_HPP
     ...
     #endif // BOOST_GEOMETRY_<DIR1>_<DIR2>_<FILE>_HPP
-`
 
 * `#include` directives shall be ordered according the most authoritative header:
     * C Standard Library (using C++ library names, i.e. `<cstdlib>`)
