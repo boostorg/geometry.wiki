@@ -74,12 +74,12 @@ struct my_new_model
 struct T
 {
     T(int a, int b)
-        : a(a)
-        , b(b)
+        : m_a(a)
+        , m_b(b)
     {}
 
-    int a;
-    int b;
+    int m_a;
+    int m_b;
 };
 ```
 * Template declaration with long template parameter list shall be formatted
