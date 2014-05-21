@@ -85,7 +85,7 @@ struct T
 * Template declaration with long template parameter list shall be formatted
   with one template parameter per line, all parameters indented,
   but `<` and `>` brackets not indented:
-```
+```c++
 template
 <
     typename T,
@@ -95,13 +95,13 @@ template
 struct polygon
 {
     typedef typename boost::remove_const
-    <
-        typename traits::point_type<T>::type
-    >::type type
+        <
+            typename traits::point_type<T>::type
+        >::type type
 };
 ```
 * References and pointers should be formatted emphasizing type, not syntax:
-```
+```c++
 T const& t;
 T* t;
 T* const t;
@@ -109,7 +109,7 @@ T const* t;
 T const* const t;
 ```
 * Braces enclosing block of code (if-else, loops) should be placed in separate lines
-```
+```c++
 if (expr)
 {
 }
@@ -133,7 +133,7 @@ if (expr)
 * Avoid cryptic names and abbreviations for elements used in wider context (e.g. types, functions).
   Short names are allowed if context of use is local, narrow and easily tracable
   For example, use of `it` for `iterator` in body of a loop in function:
-```
+```c++
 template <typename Range, typename Functor>
 static inline void apply(Range& range, Functor& f)
 {
@@ -164,7 +164,7 @@ static inline void apply(Range& range, Functor& f)
 * This way the implementation structs are building blocks, they can be reused
 * In fact they are reused often by the multi-versions of the algorithms
 
-```
+```c++
 namespace boost { namespace geometry
 {
 
