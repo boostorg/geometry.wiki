@@ -168,6 +168,7 @@ static inline void apply(Range& range, Functor& f)
 namespace boost { namespace geometry
 {
 
+#ifndef DOXYGEN_NO_DETAIL
 namespace detail { namespace foo
 {
 
@@ -183,7 +184,9 @@ struct foo_point
 };
 
 }} // namespace detail::foo
+#endif // DOXYGEN_NO_DETAIL
 
+#ifndef DOXYGEN_NO_DISPATCH
 namespace dispatch
 {
 
@@ -200,6 +203,7 @@ struct foo
 ...
 
 } // namespace dispatch
+#endif // DOXYGEN_NO_DISPATCH
 
 template <typename Point>
 inline int foo(Point const& point)
