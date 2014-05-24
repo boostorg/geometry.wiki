@@ -206,7 +206,11 @@ struct foo
 template <typename Point>
 inline int foo(Point const& point)
 {
-    return dispatch<Point>::apply(point);
+    // Checking if the geometry type fulfils the concept should be done as early as possible,
+    // so in the first entry point
+    concept::check<Point const>();
+
+    return dispatch::foo<Point>::apply(point);
 }
 
 }} // namespace boost::geometry
