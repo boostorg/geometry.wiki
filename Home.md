@@ -30,7 +30,7 @@ Boost.Geometry contains contributions by:
 * Federico Fernández (preliminary version of R-tree spatial index)
 * Karsten Ahnert (patch for cross-track distance)
 * Mats Taraldsvik (documentation: adapting a legacy model)
-* Samuel Debionne (variant support for distance)
+* Samuel Debionne (variant support for distance, intersection, expand, crosses and assign)
 
 ### External links
 
