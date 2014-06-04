@@ -151,7 +151,7 @@ static inline void apply(Range& range, Functor& f)
   and an active role in the runtime functioning of the program.
 * In case of a template, prefer use of typename keyword over class.
 
-### Specialisations and dispatching conventions
+### Specializations and dispatching conventions
 
 * Algorithms are free inline functions, taking any geometry. Parameters are often one or two geometries
 * There might be an overload for a strategy. The strategy takes, a.o. care of coordinate systems
