@@ -33,10 +33,10 @@ Other helpful links:
 
 ### Testing the development branch of Boost.Geometry
 
-Those are the steps which must be done to check out the Boost.Geometry repository and run tests
+Those are the steps which must be done to checkout the Boost.Geometry repository and run tests
 (also described here: https://svn.boost.org/trac/boost/wiki/TryModBoost#Developing).
 
-Check out the develop branch
+Pull the develop branch
 
     cd libs/geometry
     git checkout develop
