@@ -1,5 +1,6 @@
+[**Home**](http://github.com/boostorg/geometry/wiki)
+
 ##### Table of Contents
-* [**Home**](http://github.com/boostorg/geometry/wiki)
 * [**Introduction**](http://github.com/boostorg/geometry/wiki/Introduction)
 * [**Compilation**](http://github.com/boostorg/geometry/wiki/Compilation)
 * [**Design Rationale**](http://github.com/boostorg/geometry/wiki/Design-Rationale)
