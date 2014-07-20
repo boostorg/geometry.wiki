@@ -1,4 +1,4 @@
-[**Home**](http://github.com/boostorg/geometry/wiki)
+[![Home](https://github.com/boostorg/geometry/raw/develop/doc/other/logo/logo64x64.png)](http://github.com/boostorg/geometry/wiki)
 
 ##### Table of Contents
 * [**Introduction**](http://github.com/boostorg/geometry/wiki/Introduction)
