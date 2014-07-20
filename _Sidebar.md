@@ -1,0 +1,5 @@
+[Boost Homepage](http://boost.org)
+[Documentation](http://boost.org/libs/geometry)
+[Download](http://www.boost.org/users/download/)
+[Issue Tracker](http://www.boost.org/development/bugs.html)
+[Mailing list](http://lists.boost.org/mailman/listinfo.cgi/geometry)
