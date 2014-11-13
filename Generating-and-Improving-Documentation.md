@@ -9,8 +9,6 @@
 
 ### Introduction
 
-If you think that the documentation of Boost.Geometry could be improved and are willing to help, this tutorial is for you.
-
 Boost.Geometry documentation is generated using Boost.QuickBook which is a WikiWiki style documentation tool. The logical structure of documentation is described in text files using markup language. Then e.g. html or pdf documentation can be generated. More information can be found here: ([Boost.QuickBook](http://www.boost.org/doc/libs/1_57_0/doc/html/quickbook.html))
 
 In this tutorial we'll focus on generating html documentation, e.g. available at the official webpage ([Boost.Geometry documentation](http://www.boost.org/libs/geometry)).
@@ -58,4 +56,4 @@ The resulting documentation should be generated in `BOOST_ROOT/libs/geometry/doc
 
 The documentation files can be found in the `BOOST_ROOT/libs/geometry/doc` directory. Sections like _Introduction_, _Quick_ _Start_, etc. can be found there as QBK files. The reference on the other hand is generated automatically with `doxygen` and `doxygen_xml2qbk`, so to improve the description of algorithms it'd be required to modify the source files.
 
-If you had any problems or questions, please ask on the [mailing list](http://lists.boost.org/mailman/listinfo.cgi/geometry). It's also wise to consult the changes on the list beforehand since someone might be already working on them.
+If you had any problems or questions, please ask on the [mailing list](http://lists.boost.org/mailman/listinfo.cgi/geometry). Furthermore it'd be wise to consult the changes on the list beforehand since someone might already be working on the same or similar thing.
