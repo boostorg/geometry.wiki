@@ -43,7 +43,7 @@ Pull the develop branch
     git branch -vv
     git pull
 
-Run the tests
+Run the tests (assuming that Boost directory was added to PATH)
 
     b2 test
 
