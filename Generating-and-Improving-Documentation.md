@@ -1,3 +1,12 @@
+### Table of Contents
+
+* [Introduction](#introduction)
+* [Generating documentation](#generating-documentation)
+    * [Prerequesites](#prerequesites)
+    * [Preparation](#preparation)
+    * [Building documentation](#building-documentation)
+* [Improving documentation](#improving-documentation)
+
 ### Introduction
 
 If you think that the documentation of Boost.Geometry could be improved and are willing to help, this tutorial is for you.
