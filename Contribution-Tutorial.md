@@ -253,7 +253,7 @@ Change it by clicking the "Edit" button on the right side and pick develop branc
 
 ![change base branch](https://raw.githubusercontent.com/boostorg/geometry/gh_wiki/contribution/change_pull_base.png)
 
-add some nice title and description
+add title and description
 
 ![Pull request title](https://raw.githubusercontent.com/boostorg/geometry/gh_wiki/contribution/pull_request_title.png)
 
