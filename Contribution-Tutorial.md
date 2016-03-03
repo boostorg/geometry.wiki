@@ -19,7 +19,7 @@
 
 ### Prerequesites
 
-* git (Git BASH on Windows)
+* git (see [Getting Started with Git](https://svn.boost.org/trac/boost/wiki/Git/GitHome))
 * a compiler to run Boost tests - gcc, clang, Visual Studio Express, etc.
 * configured GitHub account
 * every step mentioned here: [TryModBoost](https://svn.boost.org/trac/boost/wiki/TryModBoost) understood and tested.
