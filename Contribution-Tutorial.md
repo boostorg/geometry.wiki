@@ -38,7 +38,7 @@ Those are the steps which must be done to checkout the Boost.Geometry repository
 
 Pull the develop branch
 
-    cd libs/geometry
+    cd modular-boost/libs/geometry
     git checkout develop
     git branch -vv
     git pull
