@@ -34,7 +34,7 @@ Other helpful links:
 ### Testing the development branch of Boost.Geometry
 
 Those are the steps which must be done to checkout the Boost.Geometry repository and run tests
-(see also: https://github.com/boostorg/boost/wiki/Getting-Started).
+(see also: [Getting Started with Boost](https://github.com/boostorg/boost/wiki/Getting-Started)).
 
 Clone Boost repository, build `b2` and create directory containing Boost headers
 
