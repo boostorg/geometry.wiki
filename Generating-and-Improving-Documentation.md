@@ -46,9 +46,9 @@ Enter the directory containing Boost.Geometry documentation (assuming you were i
 
     cd libs/geometry/doc
 
-Execute `make_qbk.py` python script (calling `doxygen`, `doxygen_xml2qbk` and `b2`) e.g. running
+Execute `b2` (running `make_qbk.py` python script calling `doxygen`, `doxygen_xml2qbk`) e.g.:
 
-    python make_qbk.py
+    ../../../b2
 
 The resulting documentation should be generated in `BOOST_ROOT/libs/geometry/doc/html` directory.
 
