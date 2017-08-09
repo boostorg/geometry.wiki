@@ -34,7 +34,7 @@ Install required programs/libraries and configure Boost
 
 Compile `doxygen_xml2qbk` tool shipped with Boost.Geometry. Assuming you're in Boost root directory (below as `BOOST_ROOT`) call
 
-    ./b2 libs/geometry/src/docutils/tools/doxygen_xml2qbk
+    ./b2 libs/geometry/doc/src/docutils/tools/doxygen_xml2qbk
 
 The compiled tool should be placed in `BOOST_ROOT/dist/bin` directory.
 
