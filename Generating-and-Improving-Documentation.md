@@ -38,7 +38,7 @@ Compile `doxygen_xml2qbk` tool shipped with Boost.Geometry. Assuming you're in B
 
 The compiled tool should be placed in `BOOST_ROOT/dist/bin` directory.
 
-Make sure that you can call all of the above programs from any directory, including `doxygen_xml2qbk` and `b2`. If needed add Boost root directory and `BOOST_ROOT/dist/bin` to `PATH`.
+Make sure that you can call all of the above programs from any directory, including `doxygen_xml2qbk` and `b2`. If needed add Boost root directory and `BOOST_ROOT/dist/bin` to `PATH` environment variable.
 
 #### Building documentation
 
@@ -46,9 +46,9 @@ Enter the directory containing Boost.Geometry documentation (assuming you were i
 
     cd libs/geometry/doc
 
-Execute `b2` (running `make_qbk.py` python script calling `doxygen`, `doxygen_xml2qbk`) e.g.:
+Execute `b2` (running `make_qbk.py` python script calling `doxygen`, `doxygen_xml2qbk`). Note that at this point `BOOST_ROOT` and `BOOST_ROOT/dist/bin` should've been added to PATH environment variable.
 
-    ../../../b2
+    b2
 
 The resulting documentation should be generated in `BOOST_ROOT/libs/geometry/doc/html` directory.
 
