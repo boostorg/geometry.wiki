@@ -11,6 +11,9 @@
 * [**Guidelines for Developers**](http://github.com/boostorg/geometry/wiki/Guidelines-for-Developers)
 * [**Generating and Improving Documentation**](https://github.com/boostorg/geometry/wiki/Generating-and-Improving-Documentation)
 
+##### Resources
+* [**Debugging**](http://github.com/boostorg/geometry/wiki/Debugging)
+
 ##### External Links
 * [**Homepage**](http://boost.org)
 * [**Documentation**](http://boost.org/libs/geometry)
