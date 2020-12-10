@@ -16,6 +16,7 @@
 * [Compilation](http://github.com/boostorg/geometry/wiki/Compilation)
 * [Design Rationale](http://github.com/boostorg/geometry/wiki/Design-Rationale)
 * [Quick Start](http://github.com/boostorg/geometry/wiki/Quick-Start)
+* [Talks](http://github.com/boostorg/geometry/wiki/Talks) - conference talks and video lectures
 
 ### For Contributors
 
