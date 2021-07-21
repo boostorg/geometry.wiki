@@ -106,13 +106,18 @@ T* const t;
 T const* t;
 T const* const t;
 ```
-* Braces enclosing block of code (if-else, loops) should be placed in separate lines
+* Braces enclosing block of code (if-else, loops) should be placed in separate lines:
 ```c++
 if (expr)
 {
 }
 ```
 * Parentheses around expressions should not be pre/post-fixed with spaces.
+* In some cases it is allowed to write blocks of code at the same line but only if the line is short and it's contextually reasonable:
+```c++
+std::size_t size() const { return 3; }
+[]() { return false; }
+```
 
 ### Naming conventions
 
