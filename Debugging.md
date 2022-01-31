@@ -6,7 +6,7 @@ Debugger visualizers are installed together with the Graphical Debugging extensi
 
 ![Graphical Debugging for Visual Studio](https://raw.githubusercontent.com/awulkiew/graphical-debugging/master/images/graphical_debugging.png)
 
-You may also manually use **\*.natvis** files from [here](https://github.com/awulkiew/graphical-debugging/tree/master/Visual_Studio_2017/GraphicalDebugging). They may work with Visual Studio 2012 and 2021.
+You may also manually use **\*.natvis** files from [here](https://github.com/awulkiew/graphical-debugging/tree/master/Visual_Studio_2017/GraphicalDebugging). They may work with Visual Studio 2012 and 2022.
 
 ### Visual Studio Code
 
