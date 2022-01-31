@@ -14,6 +14,8 @@ Graphical Debugging extension is available at [marketplace](https://marketplace.
 
 ![Graphical Debugging for Visual Studio Code](https://raw.githubusercontent.com/awulkiew/graphical-debugging-vscode/master/resources/extension.png)
 
+You may also manually use **\*.natvis** files from [here](https://github.com/awulkiew/graphical-debugging/tree/master/Visual_Studio_2017/GraphicalDebugging).
+
 ### QtCreator
 
 Debugging helpers are available at [github](https://github.com/awulkiew/debugging-helpers).
