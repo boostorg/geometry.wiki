@@ -4,7 +4,7 @@ Conference talks and video lectures about Boost.Geometry:
 - [FOSDEM 2020: Working with spatial trajectories in Boost Geometry](https://www.youtube.com/watch?v=ih8lI0w-01g) by Vissarion Fysikopoulos
 - [FOSS4G 2019: Spatial Reference Systems Transformations with Boost.Geometry](https://www.youtube.com/watch?v=A1XdWe7On4A) by Adam Wulkiewicz
 - [FOSS4G 2019: Geodesic algorithms: an experimental study](https://www.youtube.com/watch?v=3wx2vwxw-Gg&list=PL0H28q6tOtq5ql3PTVDWntbXXl_QcrNiB&index=2) by Vissarion Fysikopoulos
-- [CppEurope 2019](https://www.youtube.com/watch?v=50qE5AJKols) by Vissarion Fysikopoulos and Adam Wulkiewicz
+- [CppEurope 2019: Boost.Geometry: an introduction to geographic computation](https://www.youtube.com/watch?v=50qE5AJKols) by Vissarion Fysikopoulos and Adam Wulkiewicz
 - [FOSDEM 2019: Latest developments in Boost Geometry](https://www.youtube.com/watch?v=UZzNlE0PVoQ) by Vissarion Fysikopoulos
 - [FOSDEM 2019: Spatial Reference Systems Transformations with Boost.Geometry](https://www.youtube.com/watch?v=dA5zcnNJKDY) by Adam Wulkiewicz
 - [FOSDEM 2018: Distance computation in Boost.Geometry](https://www.youtube.com/watch?v=80nTr09x8Rk) by Vissarion Fysikopoulos
