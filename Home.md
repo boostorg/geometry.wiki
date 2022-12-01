@@ -5,8 +5,9 @@
 #### Mateusz Loskot
 #### Adam Wulkiewicz
 #### Menelaos Karavelas
+#### Vissarion Fisikopoulos
 
-*Copyright © 2009-2016 Barend Gehrels, Bruno Lalande, Mateusz Loskot, Adam Wulkiewicz, Oracle and/or its affiliates*
+Copyright © 2009-2022 Barend Gehrels, Bruno Lalande, Mateusz Loskot, Adam Wulkiewicz, Oracle and/or its affiliates
 
 *Distributed under the Boost Software License, Version 1.0. (See accompanying file LICENSE_1_0.txt or copy at [http://www.boost.org/LICENSE_1_0.txt](http://www.boost.org/LICENSE_1_0.txt))*
 
