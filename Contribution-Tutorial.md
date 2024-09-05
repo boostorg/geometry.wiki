@@ -41,7 +41,7 @@ Clone Boost repository, build `b2` and create directory containing Boost headers
     git clone --recursive https://github.com/boostorg/boost.git
     cd boost
     git checkout develop
-    .\bootstrap
+    .\bootstrap.sh
 
 Optionally, create full content of `/boost` virtual directory with all Boost headers. Otherwise, required headers will be linked on demand while building tests or examples.
 
