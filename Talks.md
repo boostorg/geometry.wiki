@@ -1,5 +1,6 @@
 Conference talks and video lectures about Boost.Geometry:
 
+- [C++ Under the Sea 2024: Exploring Boost.Geometry: A Library Based on Concepts, Traits and Tag Dispatching](https://www.youtube.com/watch?v=UcxD_ORaMM0) by Barend Gehrels
 - [FOSDEM 2020: Boost.Geometry R-tree - speeding up geographical computation](https://www.youtube.com/watch?v=NoHqZunwQcg) by Adam Wulkiewicz
 - [FOSDEM 2020: Working with spatial trajectories in Boost Geometry](https://www.youtube.com/watch?v=ih8lI0w-01g) by Vissarion Fysikopoulos
 - [FOSS4G 2019: Spatial Reference Systems Transformations with Boost.Geometry](https://www.youtube.com/watch?v=A1XdWe7On4A) by Adam Wulkiewicz
